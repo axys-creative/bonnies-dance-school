@@ -6,7 +6,9 @@
 	let { data } = $props();
 </script>
 
-<HeroSimple id="hero" {...hero} />
+{#if hero.show}
+	<HeroSimple id="hero" {...hero} />
+{/if}
 
 <section class="posts">
 	{#each data.posts as post, index (post.slug)}

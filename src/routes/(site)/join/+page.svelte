@@ -5,5 +5,9 @@
 	import registration from '$lib/content/page_join/registration-form.json';
 </script>
 
-<HeroAbout id="hero" {...hero} />
-<RegistrationForm id="registration" {...registration} />
+{#if hero.show}
+	<HeroAbout id="hero" {...hero} />
+{/if}
+{#if registration.show}
+	<RegistrationForm id="registration" {...registration} />
+{/if}

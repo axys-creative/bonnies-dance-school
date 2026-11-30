@@ -3,4 +3,6 @@
 	import HeroSimple from '$lib/sections/hero-simple.svelte';
 </script>
 
-<HeroSimple id="hero" {...hero} />
+{#if hero.show}
+	<HeroSimple id="hero" {...hero} />
+{/if}

@@ -89,7 +89,8 @@
 					"label": "Body",
 					"widget": "markdown"
 				}
-			]
+			],
+			"hide": true
 		},
 		{
 			"name": "page_home",
@@ -101,6 +102,14 @@
 					"file": "src/lib/content/page_home/hero-load-marquee-slide.json",
 					"preview_path": "#hero",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "heading",
 							"label": "Heading",
@@ -275,6 +284,14 @@
 					"preview_path": "#headline",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "lines",
 							"label": "Lines",
 							"widget": "list",
@@ -308,6 +325,14 @@
 					"preview_path": "#tunnel",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "img",
 							"label": "Image",
 							"widget": "object",
@@ -334,6 +359,14 @@
 					"file": "src/lib/content/page_home/cards-three.json",
 					"preview_path": "#vision",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -398,6 +431,14 @@
 					"file": "src/lib/content/page_home/location.json",
 					"preview_path": "#location",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -495,10 +536,18 @@
 					"preview_path": "#reviews",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "title",
 							"label": "Title",
 							"widget": "string",
-							"hint": "Style words with [words]{.class}. Syntax and class list: axyscreative.com/tokens"
+							"hint": "Style words with [words]{.class}. Syntax and class list: axyscreative.com/tokens The reviews themselves are edited under Global → Reviews."
 						},
 						{
 							"name": "description",
@@ -571,6 +620,14 @@
 					"preview_path": "about#hero",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "title",
 							"label": "Title",
 							"widget": "string",
@@ -597,6 +654,14 @@
 					"file": "src/lib/content/page_about/image-half.json",
 					"preview_path": "about#image",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "img",
 							"label": "Image",
@@ -625,6 +690,14 @@
 					"preview_path": "about#approach",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "eyebrowText",
 							"label": "Eyebrow text",
 							"widget": "string",
@@ -645,6 +718,14 @@
 					"file": "src/lib/content/page_about/stats-sticky.json",
 					"preview_path": "about#stats",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -698,10 +779,62 @@
 					"preview_path": "about#reviews",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
+							"name": "eyebrowText",
+							"label": "Eyebrow text",
+							"widget": "string",
+							"required": false
+						},
+						{
+							"name": "eyebrowIcon",
+							"label": "Eyebrow icon",
+							"widget": "image",
+							"required": false,
+							"hint": "An SVG icon; it takes the eyebrow color."
+						},
+						{
 							"name": "title",
 							"label": "Title",
 							"widget": "string",
+							"hint": "Style words with [words]{.class}. Syntax and class list: axyscreative.com/tokens The reviews themselves are edited under Global → Reviews."
+						},
+						{
+							"name": "description",
+							"label": "Description",
+							"widget": "text",
+							"required": false,
 							"hint": "Style words with [words]{.class}. Syntax and class list: axyscreative.com/tokens"
+						},
+						{
+							"name": "pageSize",
+							"label": "Reviews per page",
+							"widget": "number",
+							"default": 3,
+							"value_type": "int",
+							"min": 1,
+							"required": false,
+							"hint": "How many reviews show at first, and how many each press of the button adds."
+						},
+						{
+							"name": "moreText",
+							"label": "More button text",
+							"widget": "string",
+							"required": false,
+							"hint": "Defaults to View more."
+						},
+						{
+							"name": "lessText",
+							"label": "Collapse button text",
+							"widget": "string",
+							"required": false,
+							"hint": "Shown once every review is visible. Defaults to Collapse."
 						}
 					]
 				}
@@ -717,6 +850,14 @@
 					"file": "src/lib/content/page_contact/hero-about.json",
 					"preview_path": "contact#hero",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -744,6 +885,14 @@
 					"file": "src/lib/content/page_contact/cards-three.json",
 					"preview_path": "contact#contact-cards",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -809,6 +958,14 @@
 					"preview_path": "contact#faq",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "eyebrowText",
 							"label": "Eyebrow text",
 							"widget": "string",
@@ -863,6 +1020,14 @@
 					"preview_path": "join#hero",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "title",
 							"label": "Title",
 							"widget": "string",
@@ -889,6 +1054,14 @@
 					"file": "src/lib/content/page_join/registration-form.json",
 					"preview_path": "join#registration",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "tuition",
 							"label": "Tuition",
@@ -978,6 +1151,14 @@
 					"preview_path": "blog#hero",
 					"fields": [
 						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
+						{
 							"name": "eyebrowText",
 							"label": "Eyebrow text",
 							"widget": "string",
@@ -998,7 +1179,8 @@
 						}
 					]
 				}
-			]
+			],
+			"hide": true
 		},
 		{
 			"name": "page_form_submit",
@@ -1010,6 +1192,14 @@
 					"file": "src/lib/content/page_form_submit/hero-simple.json",
 					"preview_path": "form-submit#hero",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "title",
 							"label": "Title",
@@ -1090,7 +1280,8 @@
 						}
 					]
 				}
-			]
+			],
+			"hide": true
 		},
 		{
 			"name": "page_sections",
@@ -1289,7 +1480,8 @@
 						}
 					]
 				}
-			]
+			],
+			"hide": true
 		},
 		{
 			"name": "page_404",
@@ -1300,6 +1492,14 @@
 					"label": "Hero",
 					"file": "src/lib/content/page_404/hero-simple.json",
 					"fields": [
+						{
+							"name": "show",
+							"label": "Show this section",
+							"widget": "boolean",
+							"default": true,
+							"required": false,
+							"hint": "Turn off to hide this section on the site. Its content is kept."
+						},
 						{
 							"name": "eyebrowText",
 							"label": "Eyebrow text",
@@ -1391,9 +1591,6 @@
 		{
 			"name": "global",
 			"label": "Global",
-			"editor": {
-				"preview": false
-			},
 			"files": [
 				{
 					"name": "navigation",
@@ -1602,342 +1799,6 @@
 					]
 				},
 				{
-					"name": "header_simple",
-					"label": "Header (simple)",
-					"file": "src/lib/content/global/header-simple.json",
-					"fields": [
-						{
-							"name": "float",
-							"label": "Floating",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Inset, rounded bar with an outside gap."
-						},
-						{
-							"name": "glass",
-							"label": "Glass background",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Frosted glass with refracting edges in Chrome. Other browsers get the blur."
-						},
-						{
-							"name": "blur",
-							"label": "Blur background",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "A plain translucent, blurred background. Ignored when Glass is on."
-						},
-						{
-							"name": "hideOnScroll",
-							"label": "Hide on scroll down",
-							"widget": "boolean",
-							"default": true,
-							"required": false
-						},
-						{
-							"name": "showSkipLink",
-							"label": "Show skip to content link",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Accessibility. Leave on."
-						},
-						{
-							"name": "linkPlacement",
-							"label": "Link placement",
-							"widget": "select",
-							"options": ["start", "center", "end"],
-							"default": "center"
-						},
-						{
-							"name": "navButton",
-							"label": "Mobile menu button",
-							"widget": "object",
-							"fields": [
-								{
-									"name": "symbol",
-									"label": "Symbol",
-									"widget": "select",
-									"options": ["burger", "oreo", "stairs", "chocolate", "kebab"],
-									"default": "burger",
-									"hint": "Burger is two lines, oreo is two lines with rounded outer corners that twirl into the X, stairs is three stepped lines (short, long, short) that form the X, chocolate is nine dots, kebab is three vertical dots."
-								},
-								{
-									"name": "shape",
-									"label": "Shape",
-									"widget": "select",
-									"options": ["square", "round"],
-									"default": "square"
-								},
-								{
-									"name": "type",
-									"label": "Style",
-									"widget": "select",
-									"options": ["icon", "button"],
-									"default": "icon",
-									"hint": "Button puts the symbol in a bordered box."
-								},
-								{
-									"name": "text",
-									"label": "Text beside the symbol",
-									"widget": "string",
-									"required": false,
-									"hint": "Optional, e.g. menu."
-								}
-							]
-						}
-					]
-				},
-				{
-					"name": "header_island",
-					"label": "Header (island)",
-					"file": "src/lib/content/global/header-island.json",
-					"fields": [
-						{
-							"name": "glass",
-							"label": "Glass background",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Frosted glass with refracting edges in Chrome. Other browsers get the blur."
-						},
-						{
-							"name": "blur",
-							"label": "Blur background",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "A plain translucent, blurred background. Ignored when Glass is on."
-						},
-						{
-							"name": "hideOnScroll",
-							"label": "Hide on scroll down",
-							"widget": "boolean",
-							"default": true,
-							"required": false
-						},
-						{
-							"name": "showSkipLink",
-							"label": "Show skip to content link",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Accessibility. Leave on."
-						},
-						{
-							"name": "navButton",
-							"label": "Menu button",
-							"widget": "object",
-							"fields": [
-								{
-									"name": "symbol",
-									"label": "Symbol",
-									"widget": "select",
-									"options": ["burger", "oreo", "stairs", "chocolate", "kebab"],
-									"default": "burger",
-									"hint": "Burger is two lines, oreo is two lines with rounded outer corners that twirl into the X, stairs is three stepped lines (short, long, short) that form the X, chocolate is nine dots, kebab is three vertical dots."
-								},
-								{
-									"name": "shape",
-									"label": "Shape",
-									"widget": "select",
-									"options": ["square", "round"],
-									"default": "square"
-								},
-								{
-									"name": "type",
-									"label": "Style",
-									"widget": "select",
-									"options": ["icon", "button"],
-									"default": "icon",
-									"hint": "Button puts the symbol in a bordered box."
-								},
-								{
-									"name": "text",
-									"label": "Text beside the symbol",
-									"widget": "string",
-									"required": false,
-									"hint": "Optional, e.g. menu."
-								}
-							]
-						}
-					]
-				},
-				{
-					"name": "header_absolute",
-					"label": "Header (absolute)",
-					"file": "src/lib/content/global/header-absolute.json",
-					"fields": [
-						{
-							"name": "logoPlacement",
-							"label": "Logo placement",
-							"widget": "select",
-							"options": ["start", "center", "end"],
-							"default": "start",
-							"hint": "Where the logo sits along the top."
-						},
-						{
-							"name": "controlsPlacement",
-							"label": "Buttons placement",
-							"widget": "select",
-							"options": ["start", "center", "end"],
-							"default": "end",
-							"hint": "Where the buttons and menu button sit. Not the same side as the logo, or they overlap."
-						},
-						{
-							"name": "position",
-							"label": "Position",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Fixed (stays on screen)",
-									"value": "fixed"
-								},
-								{
-									"label": "Absolute (scrolls away with the page)",
-									"value": "absolute"
-								}
-							],
-							"default": "fixed"
-						},
-						{
-							"name": "hideOnScroll",
-							"label": "Hide on scroll down",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "Only with Fixed."
-						},
-						{
-							"name": "blend",
-							"label": "Invert colors over the page",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "Keeps the logo and buttons readable over any picture or color. Works best with text or underline buttons."
-						},
-						{
-							"name": "desktopLayout",
-							"label": "Large screen layout",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Links in the middle, with a strap",
-									"value": "links"
-								},
-								{
-									"label": "Buttons and menu button",
-									"value": "controls"
-								}
-							],
-							"default": "links",
-							"hint": "Links shows the navigation in the middle and a strap of social links in the corner, and the menu button only on small screens."
-						},
-						{
-							"name": "mobileNav",
-							"label": "Small screen menu",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Slide-out panel from the right",
-									"value": "slide"
-								},
-								{
-									"label": "Full-screen overlay",
-									"value": "overlay"
-								}
-							],
-							"default": "slide",
-							"hint": "The slide-out covers about three quarters of the screen, with no backdrop, and all of it on the smallest screens."
-						},
-						{
-							"name": "navSurface",
-							"label": "Menu background",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Solid",
-									"value": "solid"
-								},
-								{
-									"label": "Blur",
-									"value": "blur"
-								},
-								{
-									"label": "Glass",
-									"value": "glass"
-								}
-							],
-							"default": "solid",
-							"hint": "Solid is the page color. Blur is translucent and blurred. Glass adds refracting edges in Chrome, and blur elsewhere."
-						},
-						{
-							"name": "strapIcon",
-							"label": "Strap icon",
-							"widget": "string",
-							"required": false,
-							"default": "orbit",
-							"hint": "An icon name from the icons folder. A placeholder for now. Leave empty for none."
-						},
-						{
-							"name": "showCtas",
-							"label": "Show buttons beside the menu button",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "From the large breakpoint up. Only with the Buttons and menu button layout."
-						},
-						{
-							"name": "showSkipLink",
-							"label": "Show skip to content link",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Accessibility. Leave on."
-						},
-						{
-							"name": "navButton",
-							"label": "Menu button",
-							"widget": "object",
-							"fields": [
-								{
-									"name": "symbol",
-									"label": "Symbol",
-									"widget": "select",
-									"options": ["burger", "oreo", "stairs", "chocolate", "kebab"],
-									"default": "burger",
-									"hint": "Burger is two lines, oreo is two lines with rounded outer corners that twirl into the X, stairs is three stepped lines (short, long, short) that form the X, chocolate is nine dots, kebab is three vertical dots."
-								},
-								{
-									"name": "shape",
-									"label": "Shape",
-									"widget": "select",
-									"options": ["square", "round"],
-									"default": "square"
-								},
-								{
-									"name": "type",
-									"label": "Style",
-									"widget": "select",
-									"options": ["icon", "button"],
-									"default": "icon",
-									"hint": "Button puts the symbol in a bordered box."
-								},
-								{
-									"name": "text",
-									"label": "Text beside the symbol",
-									"widget": "string",
-									"required": false,
-									"hint": "Optional, e.g. menu."
-								}
-							]
-						}
-					]
-				},
-				{
 					"name": "header_links",
 					"label": "Header (links)",
 					"file": "src/lib/content/global/header-links.json",
@@ -1977,146 +1838,24 @@
 					]
 				},
 				{
-					"name": "header_basic",
-					"label": "Header (basic)",
-					"file": "src/lib/content/global/header-basic.json",
-					"fields": [
-						{
-							"name": "position",
-							"label": "Position",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Fixed (stays on screen)",
-									"value": "fixed"
-								},
-								{
-									"label": "Absolute (scrolls away with the page)",
-									"value": "absolute"
-								}
-							],
-							"default": "fixed"
-						},
-						{
-							"name": "hideOnScroll",
-							"label": "Hide on scroll down",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "Only with Fixed."
-						},
-						{
-							"name": "blend",
-							"label": "Invert colors over the page",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "Keeps the logo and buttons readable over any picture or color. Works best with text or underline buttons."
-						},
-						{
-							"name": "navSurface",
-							"label": "Menu background",
-							"widget": "select",
-							"options": [
-								{
-									"label": "Solid",
-									"value": "solid"
-								},
-								{
-									"label": "Blur",
-									"value": "blur"
-								},
-								{
-									"label": "Glass",
-									"value": "glass"
-								}
-							],
-							"default": "solid",
-							"hint": "Solid is the page color. Blur is translucent and blurred. Glass adds refracting edges in Chrome, and blur elsewhere."
-						},
-						{
-							"name": "socialSolid",
-							"label": "Social links as buttons",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "Puts each social icon in a box in the solid button style."
-						},
-						{
-							"name": "showSkipLink",
-							"label": "Show skip to content link",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Accessibility. Leave on."
-						},
-						{
-							"name": "navButton",
-							"label": "Menu button",
-							"widget": "object",
-							"fields": [
-								{
-									"name": "symbol",
-									"label": "Symbol",
-									"widget": "select",
-									"options": ["burger", "oreo", "stairs", "chocolate", "kebab"],
-									"default": "burger",
-									"hint": "Burger is two lines, oreo is two lines with rounded outer corners that twirl into the X, stairs is three stepped lines (short, long, short) that form the X, chocolate is nine dots, kebab is three vertical dots."
-								},
-								{
-									"name": "shape",
-									"label": "Shape",
-									"widget": "select",
-									"options": ["square", "round"],
-									"default": "square"
-								},
-								{
-									"name": "type",
-									"label": "Style",
-									"widget": "select",
-									"options": ["icon", "button"],
-									"default": "icon",
-									"hint": "Button puts the symbol in a bordered box."
-								},
-								{
-									"name": "text",
-									"label": "Text beside the symbol",
-									"widget": "string",
-									"required": false,
-									"hint": "Optional, e.g. menu."
-								}
-							]
-						}
-					]
-				},
-				{
 					"name": "footer_simple",
 					"label": "Footer",
 					"file": "src/lib/content/global/footer-simple.json",
 					"fields": [
 						{
 							"name": "float",
-							"label": "Floating",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Inset, rounded bar with an outside gap."
+							"widget": "hidden",
+							"default": false
 						},
 						{
 							"name": "glass",
-							"label": "Glass background",
-							"widget": "boolean",
-							"default": true,
-							"required": false,
-							"hint": "Frosted glass with refracting edges in Chrome. Other browsers get the blur."
+							"widget": "hidden",
+							"default": false
 						},
 						{
 							"name": "blur",
-							"label": "Blur background",
-							"widget": "boolean",
-							"default": false,
-							"required": false,
-							"hint": "A plain translucent, blurred background. Ignored when Glass is on."
+							"widget": "hidden",
+							"default": false
 						},
 						{
 							"name": "includeTop",
@@ -2380,7 +2119,7 @@
 							"widget": "list",
 							"label_singular": "Review",
 							"summary": "{{fields.name}}",
-							"hint": "Shown in the Recent reviews marquee on the home page (the first six) and in the All reviews grid on the About page. Newest first.",
+							"hint": "The one list of reviews for the whole site. The About page grid shows all of them; the home page marquee shows the first six. Newest first.",
 							"fields": [
 								{
 									"name": "quote",

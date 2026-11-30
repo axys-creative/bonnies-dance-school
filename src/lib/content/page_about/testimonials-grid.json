@@ -1,3 +1,7 @@
 {
-	"title": "All reviews"
+	"show": true,
+	"title": "All reviews",
+	"pageSize": 3,
+	"moreText": "View more",
+	"lessText": "Collapse"
 }

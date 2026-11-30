@@ -2,6 +2,13 @@ import type { Component } from 'svelte';
 import globalCss from '../../styles/styles.scss?inline';
 import CardsThree from '$lib/sections/cards-three.svelte';
 import reviews from '$lib/content/global/reviews.json';
+import grid from '$lib/content/page_about/testimonials-grid.json';
+import logo from '$lib/content/global/logo.json';
+import social from '$lib/content/global/social-media.json';
+import navigation from '$lib/content/global/navigation.json';
+import headerLinksStyle from '$lib/content/global/header-links.json';
+import HeaderLinks from '$lib/components/header-links.svelte';
+import FooterSimple from '$lib/components/footer-simple.svelte';
 import RegistrationForm from '$lib/sections/registration-form.svelte';
 import TestimonialsGrid from '$lib/sections/testimonials-grid.svelte';
 import MarqueeTestimonials from '$lib/sections/marquee-testimonials.svelte';
@@ -33,7 +40,40 @@ type CreateClass = (spec: Record<string, unknown>) => unknown;
 type H = (tag: string, props?: Record<string, unknown>) => unknown;
 
 // Keyed by the file's `name` in config.json; `props` mirrors what the real page passes.
+const header = (over: Data): Data => ({
+	...navigation,
+	...headerLinksStyle,
+	logo,
+	socialLinks: social.links,
+	showSkipLink: false,
+	...over
+});
+
 const previews: Record<string, Preview> = {
+	navigation: {
+		component: HeaderLinks as unknown as Section,
+		props: (data) => header({ ...data, links: data.links ?? [], ctas: data.ctas ?? [] })
+	},
+	header_links: {
+		component: HeaderLinks as unknown as Section,
+		props: (data) => header(data)
+	},
+	logo: {
+		component: HeaderLinks as unknown as Section,
+		props: (data) => header({ logo: data })
+	},
+	social_media: {
+		component: HeaderLinks as unknown as Section,
+		props: (data) => header({ socialLinks: data.links ?? [] })
+	},
+	footer_simple: {
+		component: FooterSimple as unknown as Section,
+		props: (data) => ({ ...data, legalLinks: data.legalLinks ?? [], socialLinks: social.links })
+	},
+	reviews: {
+		component: TestimonialsGrid as unknown as Section,
+		props: (data) => ({ ...grid, testimonials: data.reviews ?? [], static: true })
+	},
 	cards_three: {
 		component: CardsThree as unknown as Section,
 		props: (data) => ({ ...data, cards: data.cards ?? [], static: true })

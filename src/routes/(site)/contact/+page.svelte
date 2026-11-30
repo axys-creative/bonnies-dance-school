@@ -7,6 +7,12 @@
 	import faq from '$lib/content/page_contact/faq.json';
 </script>
 
-<HeroAbout id="hero" {...hero} />
-<CardsThree id="contact-cards" {...cards} />
-<Faq id="faq" {...faq} />
+{#if hero.show}
+	<HeroAbout id="hero" {...hero} />
+{/if}
+{#if cards.show}
+	<CardsThree id="contact-cards" {...cards} />
+{/if}
+{#if faq.show}
+	<Faq id="faq" {...faq} />
+{/if}

@@ -1,4 +1,5 @@
 {
+	"show": true,
 	"title": "Form Submitted",
 	"description": "Thank you! We'll be notified of your form submission and reach out shortly.",
 	"cta": {
